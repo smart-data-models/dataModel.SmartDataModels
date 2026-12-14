@@ -17,7 +17,7 @@ Attribute:
       x-ngsi:
         type: Property
     dataType:
-      description: 'Json schema basic data type, boolean, integer, number, string, object or array'
+      description: Json schema basic data type, boolean, integer, number, string, object or array
       type: string
       x-ngsi:
         type: Property
@@ -27,12 +27,12 @@ Attribute:
       x-ngsi:
         type: Property
     format:
-      description: 'Either date, or time, or date-time, or URI, etc the format of the attribute according to the definitions in json schema'
+      description: Either date, or time, or date-time, or URI, etc the format of the attribute according to the definitions in json schema
       type: string
       x-ngsi:
         type: Property
     id:
-      description: "Designed identifier of the attribute in the format of its context plus the version number, such as https://smartdatamodels.org/dataModel.EnergyCIM/WindGenType4IEC/address/addressLocality#0.0.1"
+      description: Designed identifier of the attribute in the format of its context plus the version number, such as https://smartdatamodels.org/dataModel.EnergyCIM/WindGenType4IEC/address/addressLocality#0.0.1
       type: string
       x-ngsi:
         type: Property
@@ -94,7 +94,7 @@ Attribute:
       x-ngsi:
         type: Property
     typeNGSI:
-      description: 'Whether it is a Property, GeoProperty, or Relationship according to the NGSI standard. Other types could be as well'
+      description: Whether it is a Property, GeoProperty, or Relationship according to the NGSI standard. Other types could be as well
       type: string
       x-ngsi:
         type: Property
@@ -107,9 +107,9 @@ Attribute:
     - id
     - type
   type: object
-  x-derived-from: ""
-  x-disclaimer: 'Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2024 Contributors to Smart Data Models Program'
+  x-derived-from: ''
+  x-disclaimer: Redistribution and use in source and binary forms, with or without modification, are permitted  provided that the license conditions are met. Copyleft (c) 2023 Contributors to Smart Data Models Program
   x-license-url: https://github.com/smart-data-models/dataModel.SmartDataModels/blob/master/Attribute/LICENSE.md
   x-model-schema: https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/schema.json
-  x-model-tags: ""
+  x-model-tags: ''
   x-version: 0.0.1

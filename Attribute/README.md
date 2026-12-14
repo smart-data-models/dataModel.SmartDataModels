@@ -9,7 +9,7 @@ Description of the data model Attribute
 This is the model for the attributes of the data model of the Smart Data models initiative https://smartdatamodels.org you can download all of the from https://smartdatamodels.org/extra/smartdatamodels.json
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.SmartDataModels/blob/master/Attribute/doc/spec.md)
 

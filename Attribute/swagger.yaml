@@ -1,52 +1,115 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Attribute: 
-      $ref: "https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/model.yaml#/Attribute"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/swagger.yaml
 info:
-  description:  |
-    Description of the data model Attribute 
   title: Attribute
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Attribute
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/examples/example-normalized.jsonld"
+  description: 'Description of the data model Attribute '
+  version: 0.0.1
+externalDocs:
+  description: Attribute data model
+  url: https://github.com/smart-data-models/dataModel.SmartDataModels/tree/master/Attribute
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getAttributeEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Attribute
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Attribute'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/examples/example.jsonld'
+                  value:
+                  - _id: 6557985a8f4f3ce5fd4e87df
+                    id: https://smartdatamodels.org/dataModel.Hl7/Account/_valueDate/extension#0.0.1
+                    type: Attribute
+                    parentContext: https://smartdatamodels.org/dataModel.Hl7/_valueDate
+                    parentId: https://smartdatamodels.org/dataModel.Hl7/Account/_valueDate#0.0.1
+                    context: https://smartdatamodels.org/dataModel.Hl7/extension
+                    property: extension
+                    dataModel: Account
+                    repoName: dataModel.Hl7
+                    modelTags: HL7
+                    license: https://github.com/smart-data-models/dataModel.Hl7/blob/master/Account/LICENSE.md
+                    schemaVersion: 0.0.1
+                    dataType: array
+                    description: May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension
+                    '@context':
+                    - https://smart-data-models.github.io/dataModel.SmartDataModels/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsild:https://smartdatamodels.org/dataModel.Hl7/Account/_valueDate/extension#0.0.1
+                    type: Attribute
+                    _id:
+                      type: Property
+                      value: 6557985a8f4f3ce5fd4e87df
+                    parentContext:
+                      type: Property
+                      value: https://smartdatamodels.org/dataModel.Hl7/_valueDate
+                    parentId:
+                      type: Property
+                      value: https://smartdatamodels.org/dataModel.Hl7/Account/_valueDate#0.0.1
+                    context:
+                      type: Property
+                      value: https://smartdatamodels.org/dataModel.Hl7/extension
+                    property:
+                      type: Property
+                      value: extension
+                    dataModel:
+                      type: Property
+                      value: Account
+                    repoName:
+                      type: Property
+                      value: dataModel.Hl7
+                    modelTags:
+                      type: Property
+                      value: HL7
+                    license:
+                      type: Property
+                      value: https://github.com/smart-data-models/dataModel.Hl7/blob/master/Account/LICENSE.md
+                    schemaVersion:
+                      type: Property
+                      value: 0.0.1
+                    dataType:
+                      type: Property
+                      value: array
+                    description:
+                      type: Property
+                      value: May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension
+                    '@context':
+                    - https://smart-data-models.github.io/dataModel.SmartDataModels/context.jsonld
+components:
+  schemas:
+    Attribute:
+      $ref: https://smart-data-models.github.io/dataModel.SmartDataModels/Attribute/model.yaml#/Attribute
